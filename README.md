@@ -26,7 +26,7 @@ ClubSuite Donations verwaltet Ihre Spenden rechtssicher:
 ### Manuelle Installation
 ```bash
 cd /path/to/nextcloud/apps
-git clone https://github.com/clubsuite/clubsuite-donations.git
+git clone https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations.git
 php occ app:enable clubsuite-donations
 ```
 
@@ -51,7 +51,7 @@ AGPL v3 – Siehe [LICENSE](LICENSE)
 
 ## 🐛 Bugs & Feature Requests
 
-[GitHub Issues](https://github.com/clubsuite/clubsuite-donations/issues)
+[GitHub Issues](https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations/issues)
 
 ---
 

@@ -21,10 +21,10 @@ Erfordert ClubSuite Core. Empfohlen: ClubSuite Finance.]]></description>
     <author>Stefan Schulz</author>
     <namespace>ClubSuiteDonations</namespace>
     <category>organization</category>
-    <website>https://github.com/clubsuite/clubsuite-donations</website>
-    <bugs>https://github.com/clubsuite/clubsuite-donations/issues</bugs>
-    <repository type="git">https://github.com/clubsuite/clubsuite-donations.git</repository>
-    <screenshot>https://raw.githubusercontent.com/clubsuite/clubsuite-donations/main/screenshots/donations.png</screenshot>
+    <website>https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations</website>
+    <bugs>https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations/issues</bugs>
+    <repository type="git">https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations.git</repository>
+    <screenshot>https://raw.githubusercontent.com/ClubSuite-for-Nextcloud/clubsuite-donations/main/screenshots/donations.png</screenshot>
     <dependencies>
         <nextcloud min-version="28" max-version="32" />
         <php min-version="8.1" max-version="8.3" />
