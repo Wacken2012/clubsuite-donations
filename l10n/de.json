@@ -1,0 +1,8 @@
+{
+  "translations": {
+    "appName": "Spendenverwaltung",
+    "donations": "Spenden",
+    "create": "Erstellen"
+  },
+  "pluralForm": "nplurals=2; plural=(n != 1);"
+}
