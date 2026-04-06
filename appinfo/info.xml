@@ -16,7 +16,7 @@ Erfassung von Spenden und Erstellung steuerlich anerkannter Spendenbescheinigung
 
 ## Voraussetzung
 Erfordert ClubSuite Core. Empfohlen: ClubSuite Finance.]]></description>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
     <licence>agpl</licence>
     <author>Stefan Schulz</author>
     <namespace>ClubSuiteDonations</namespace>
@@ -26,7 +26,7 @@ Erfordert ClubSuite Core. Empfohlen: ClubSuite Finance.]]></description>
     <repository type="git">https://github.com/ClubSuite-for-Nextcloud/clubsuite-donations.git</repository>
     <screenshot>https://raw.githubusercontent.com/ClubSuite-for-Nextcloud/clubsuite-donations/main/screenshots/donations.png</screenshot>
     <dependencies>
-        <nextcloud min-version="28" max-version="32" />
+        <nextcloud min-version="28" max-version="33" />
         <php min-version="8.1" max-version="8.3" />
     </dependencies>
     <navigations>
